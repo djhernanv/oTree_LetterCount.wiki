@@ -1,2 +1,3 @@
 * Master Enter Button after Welcome_wait.
 * Competition Instructions Part 2 Example (2/3): Insert real numbers instead of aa, bb, ...
+* Edit beliefs Elicitation before Round 3. (Cannot ask about advanced technology)
